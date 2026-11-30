@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Ailie and Chris wedding photo album links.">
+  <title>Ailie &amp; Chris Wedding Photos</title>
+  <style>
+    @font-face {
+      font-family: "Caveat";
+      font-style: normal;
+      font-weight: 400;
+      font-display: swap;
+      src: url("fonts/caveat-latin-400.woff2") format("woff2");
+    }
+
+    @font-face {
+      font-family: "Mulish";
+      font-style: normal;
+      font-weight: 400;
+      font-display: swap;
+      src: url("fonts/mulish-latin-400.woff2") format("woff2");
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: oklch(0.983 0.008 85);
+      color: oklch(0.49 0.027 222);
+      font-family: "Mulish", Arial, sans-serif;
+    }
+
+    main {
+      position: relative;
+      isolation: isolate;
+      display: flex;
+      min-height: 100vh;
+      min-height: 100svh;
+    }
+
+    main::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      background: url("coastal-background.jpg") center bottom / cover no-repeat;
+    }
+
+    .content {
+      display: flex;
+      width: 100%;
+      flex-direction: column;
+      justify-content: flex-start;
+      align-items: center;
+      padding: 64px clamp(28px, 4vw, 80px) 28vh;
+      text-align: center;
+    }
+
+    h1 {
+      max-width: 100%;
+      margin: 0 0 28px;
+      font-family: "Caveat", cursive;
+      font-size: clamp(48px, 4.5vw, 70px);
+      font-weight: 400;
+      line-height: 1.15;
+    }
+
+    p {
+      max-width: 40ch;
+      margin: 0;
+      font-size: 16px;
+      line-height: 1.8;
+    }
+
+    .content > p:first-of-type {
+      max-width: 80ch;
+    }
+
+    .album-links + p {
+      margin-top: 28px;
+    }
+
+    .album-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 16px;
+      margin-top: 28px;
+    }
+
+    .album-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      min-height: 52px;
+      padding: 12px 22px;
+      font-size: 16px;
+      line-height: 1.5;
+      text-decoration: none;
+      box-shadow: 0 2px 6px oklch(0.3 0.02 222 / 0.08);
+    }
+
+    .album-link:hover {
+      box-shadow: 0 4px 12px oklch(0.3 0.02 222 / 0.2);
+    }
+
+    .album-link:focus-visible {
+      outline: 3px solid oklch(0.45 0.15 250);
+      outline-offset: 4px;
+    }
+
+    .album-link svg {
+      flex: none;
+      width: 28px;
+      height: 28px;
+    }
+
+    .google-photos {
+      border: 1px solid oklch(0.85 0.006 250);
+      border-radius: 8px;
+      background: oklch(0.995 0.002 250);
+      color: oklch(0.36 0.01 250);
+    }
+
+    .icloud-photos {
+      border: 1px solid transparent;
+      border-radius: 28px;
+      background: oklch(0.52 0.21 255);
+      color: oklch(0.995 0.002 250);
+    }
+
+    .icloud-photos svg {
+      padding: 2px;
+      border-radius: 6px;
+      background: oklch(0.995 0.002 250);
+    }
+
+    @media (max-width: 700px) {
+      .content {
+        padding: 48px 28px 160px;
+      }
+
+      h1 {
+        font-size: clamp(48px, 10vw, 64px);
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="content" aria-labelledby="page-title">
+      <h1 id="page-title">Ailie &amp; Chris Wedding Photos</h1>
+      <p>Please share your photos &amp; videos with us! Click on your preferred option below. Google requires signing into a Google Account. iCloud does not require an Apple account (though it looks like it does, you can put in any email address on the sign-in screen and it will work).</p>
+      <nav class="album-links" aria-label="Photo albums">
+        <a class="album-link google-photos" href="https://photos.app.goo.gl/hfTSvMNYTrfXJG5ZA">
+          <svg viewBox="0 0 48 48" aria-hidden="true">
+            <path fill="#EA4335" d="M24 24V4a10 10 0 0 1 0 20Z"/>
+            <path fill="#4285F4" d="M24 24h20a10 10 0 0 1-20 0Z"/>
+            <path fill="#34A853" d="M24 24v20a10 10 0 0 1 0-20Z"/>
+            <path fill="#FBBC04" d="M24 24H4a10 10 0 0 1 20 0Z"/>
+          </svg>
+          Google Photos
+        </a>
+        <a class="album-link icloud-photos" href="https://photos.icloud.com/shared/album/047fuZaF8DQiqCX60zfAI9Tnw">
+          <svg viewBox="0 0 48 48" aria-hidden="true">
+            <g fill-opacity="0.85">
+              <ellipse cx="24" cy="12" rx="8" ry="11" fill="#FFAD00"/>
+              <ellipse cx="24" cy="12" rx="8" ry="11" fill="#FF792F" transform="rotate(45 24 24)"/>
+              <ellipse cx="24" cy="12" rx="8" ry="11" fill="#F34F68" transform="rotate(90 24 24)"/>
+              <ellipse cx="24" cy="12" rx="8" ry="11" fill="#BE65A5" transform="rotate(135 24 24)"/>
+              <ellipse cx="24" cy="12" rx="8" ry="11" fill="#7B8BC4" transform="rotate(180 24 24)"/>
+              <ellipse cx="24" cy="12" rx="8" ry="11" fill="#5BBFBD" transform="rotate(225 24 24)"/>
+              <ellipse cx="24" cy="12" rx="8" ry="11" fill="#80C75B" transform="rotate(270 24 24)"/>
+              <ellipse cx="24" cy="12" rx="8" ry="11" fill="#D6D83D" transform="rotate(315 24 24)"/>
+            </g>
+          </svg>
+          iCloud Photos
+        </a>
+      </nav>
+      <p>Thank you for celebrating with us!</p>
+    </section>
+  </main>
+</body>
+</html>
